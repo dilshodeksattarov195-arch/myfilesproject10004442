@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cachecetch",
+        "uuid": 28424358,
+        "checksum": "gqluka"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
